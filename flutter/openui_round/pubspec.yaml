@@ -1,0 +1,20 @@
+name: openui_round
+description: >-
+  A streaming OpenUI Lang parser and a small set of round-display components
+  for Flutter: parse a card as the model types it and render it inside a
+  round panel's inscribed square.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  fake_async: ^1.3.1

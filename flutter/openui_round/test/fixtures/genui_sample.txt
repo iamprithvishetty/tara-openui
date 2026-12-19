@@ -1,0 +1,5 @@
+root = Stack([title, callout, temp, cam])
+title = Title("Tadka Dal")
+callout = Callout("Oil is at frying temperature.", "good")
+temp = PanTemp(180)
+cam = CameraPeek()
